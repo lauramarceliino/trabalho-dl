@@ -18,7 +18,20 @@ __pycache__/
 
 # Resultados gerados
 /results/
-/execucao-npad/resultados/
+/execucao-npad/resultados/*
+!/execucao-npad/resultados/avaliacao-teste-3-modelos/
+/execucao-npad/resultados/avaliacao-teste-3-modelos/*
+!/execucao-npad/resultados/avaliacao-teste-3-modelos/metrics_comparison.png
+!/execucao-npad/resultados/avaliacao-teste-3-modelos/analise_complementar/
+/execucao-npad/resultados/avaliacao-teste-3-modelos/analise_complementar/*
+!/execucao-npad/resultados/avaliacao-teste-3-modelos/analise_complementar/confusion_matrices_3_models.png
+!/execucao-npad/resultados/gpu_runs/
+/execucao-npad/resultados/gpu_runs/*
+!/execucao-npad/resultados/gpu_runs/etapa2-01/
+/execucao-npad/resultados/gpu_runs/etapa2-01/*
+!/execucao-npad/resultados/gpu_runs/etapa2-01/evaluation_test/
+/execucao-npad/resultados/gpu_runs/etapa2-01/evaluation_test/*
+!/execucao-npad/resultados/gpu_runs/etapa2-01/evaluation_test/metrics_comparison.png
 
 # Logs de execução SLURM
 slurm-*.out
