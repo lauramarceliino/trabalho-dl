@@ -1,0 +1,27 @@
+# Ambientes virtuais
+.venv/
+.venv-*/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos e checkpoints gerados
+*.pth
+*.pt
+*.ckpt
+
+# Resultados gerados
+/results/
+/execucao-npad/resultados/
+
+# Logs de execução SLURM
+slurm-*.out
+slurm-*.err
+/execucao-npad/slurm-*.out
+/execucao-npad/slurm-*.err
